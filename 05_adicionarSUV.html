@@ -10,10 +10,16 @@
 
     //ENTRADA
 
+    let carrosSUV = ["Tiggo", "Sportage", "Tucson", "EcoSport"];
+    const adicionar = prompt(`Lista: ${carrosSUV}, qual carro você deseja apresentar a lista?`);
+
 
     //PROCESSAMENTO
 
+    carrosSUV.push(adicionar);
 
     //SAÍDA
+
+    document.write(carrosSUV.join(" - "));
 
 </script>

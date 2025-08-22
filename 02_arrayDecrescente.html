@@ -7,11 +7,33 @@
     */
 
     //ENTRADA
-
+    
+    const numero1 = Number(prompt(`Insira um número`));
+    const numero2 = Number(prompt(`Insira outro número:`));
+    const numero3 = Number(prompt(`Insira outro número:`));
 
     //PROCESSAMENTO
 
+    let array = [numero1, numero2, numero3];
+
+    if (array[0] < array[1]) {
+        let resposta = array[0];
+        array[0] = array[1];
+        array[1] = resposta;
+    }
+    if (array[1] < array[2]) {
+        let resposta = array[1];
+        array[1] = array[2];
+        array[2] = resposta;
+    }
+    if (array[0] < array[1]) {
+        let resposta = array[0];
+        array[0] = array[1];
+        array[1] = resposta;
+    }
 
     //SAÍDA
+
+    document.write(array.join(" - "));
 
 </script>

@@ -14,10 +14,54 @@
 
     //ENTRADA
 
+    let carrosSUV = ["Tiggo", "Sportage", "Tucson", "EcoSport"];
+    let carrosSedan = ["Civic", "Corolla", "Arizzo", "Fusion"];
+    let carrosHatch = ["308", "Focus", "i30"];
+
+    const carro1 = prompt(`Insira o veículo que deseja inserir na lista:`);
+    const tipo1 = prompt(`Insira o tipo do primeiro veículo que você escolheu(SUV, Sedan, Hatch):`).toLowerCase();
+    const carro2 = prompt(`Insira o segundo veículo que deseja inserir na lista:`);
+    const tipo2 = prompt(`Insira o tipo do segundo veículo que você escolheu(SUV, Sedan, Hatch):`).toLowerCase();
+    const carro3 = prompt(`Insira o terceiro veículo que deseja inserir na lista:`);
+    const tipo3 = prompt(`Insira o tipo do terceiro veículo que você escolheu(SUV, Sedan, Hatch):`).toLowerCase();
 
     //PROCESSAMENTO
 
+    if (tipo1 == "suv") {
+        carrosSUV.push(carro1);
+    } else if (tipo1 == "sedan") {
+        carrosSedan.push(carro1);
+    } else if (tipo1 == "hatch") {
+        carrosHatch.push(carro1);
+    } else {
+        alert("Você não inseriu um tipo de veículo válido");
+    }
+
+    if (tipo2 == "suv") {
+        carrosSUV.push(carro2);
+    } else if (tipo2 == "sedan") {
+        carrosSedan.push(carro2);
+    } else if (tipo2 == "hatch") {
+        carrosHatch.push(carro2);
+    } else {
+        alert("Você não inseriu um tipo de veículo válido");
+    }
+    
+    if (tipo3 == "suv") {
+        carrosSUV.push(carro3);
+    } else if (tipo3 == "sedan") {
+        carrosSedan.push(carro3);
+    } else if (tipo3 == "hatch") {
+        carrosHatch.push(carro3);
+    } else {
+        alert("Você não inseriu um tipo de veículo válido");
+    }
+
 
     //SAÍDA
+
+    document.write(`Carros SUV: ${carrosSUV.join(" - ")}<br>`);
+    document.write(`Carros Sedan: ${carrosSedan.join(" - ")}<br>`);
+    document.write(`Carros Hatch: ${carrosHatch.join(" - ")}`);
 
 </script>

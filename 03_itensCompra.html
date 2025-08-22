@@ -12,10 +12,21 @@
 
     //ENTRADA
 
+    const fruta1 = prompt(`Adicione uma fruta a sua lista de compras:`);
+    const fruta2 = prompt(`Adicione uma fruta a sua lista de compras:`);
+    const fruta3 = prompt(`Adicione uma fruta a sua lista de compras:`);
+    const bebida1 = prompt(`Adicione uma bebida a sua lista de compras:`);
+    const bebida2 = prompt(`Adicione uma bebida a sua lista de compras:`);
+    const bebida3 = prompt(`Adicione uma bebida a sua lista de compras:`);
 
     //PROCESSAMENTO
 
+    const frutas = [fruta1, fruta2, fruta3];
+    const bebidas = [bebida1, bebida2, bebida3];
+    const lista = frutas.concat(bebidas);
 
     //SAÍDA
+
+    document.write(`Sua lista de frutas: ${frutas.join(", ")}; sua lista de bebidas: ${bebidas.join(", ")}; sua lista de compras geral: ${lista.join(", ")}`);
 
 </script>

@@ -14,11 +14,23 @@
 
     //ENTRADA
 
+    const nomeCores = ["azul", "amarelo", "verde", "branco", "preto", "marrom", "cinza"];
+    const cor = prompt(`Informe uma cor:`).toLowerCase;
 
     //PROCESSAMENTO
 
+    let resposta;
+    let numero = Math.floor(Math.random(nomeCores) * 7);
+
+    if (nomeCores[numero] == cor) {
+        resposta = `PARABÉNS! VOCÊ ESTÁ COM SORTE NA COR ${cor}`;
+    } else {
+        resposta = `NÃO FOI DESSA VEZ... TENTE NOVAMENTE!`
+    }
 
     //SAÍDA
+
+    document.write(resposta);
 
 
     /*

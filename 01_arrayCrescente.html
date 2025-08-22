@@ -8,10 +8,21 @@
 
     //ENTRADA
 
+    const numero1 = Number(prompt(`Insira um número:`));
+    const numero2 = Number(prompt(`Insira outro número:`));
 
     //PROCESSAMENTO
 
+    let resposta
+
+    if (numero1 > numero2 ) {
+        resposta = [numero2,numero1];
+    } else {
+        resposta = [numero1,numero2];
+    }
 
     //SAÍDA
+
+    document.write(resposta.join(" - "));
 
 </script>

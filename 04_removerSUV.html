@@ -10,10 +10,19 @@
 
     //ENTRADA
 
+    let carrosSUV = ["Tiggo", "Sportage", "Tucson", "EcoSport"]
+    const remover = prompt(`Insira qual dos carros você deseja remover: ${carrosSUV}(digite exatamente igual)`);
 
     //PROCESSAMENTO
 
+    let numero = carrosSUV.indexOf(remover)
+
+    if (numero > -1) {
+        carrosSUV.splice(numero, 1);
+    }
 
     //SAÍDA
+
+    document.write(carrosSUV.join(" - "));
 
 </script>
